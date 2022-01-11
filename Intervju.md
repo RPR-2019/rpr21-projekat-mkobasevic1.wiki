@@ -7,7 +7,7 @@
 Odgovori:
 1. Sve biljeske su privatne
 2. Vise studenata moze praviti svoje racune na aplikaciji i praviti svoje biljeske.
-3. Biljeske su podijeljenje na semestre i predmete. Student dodatno moze sebi praviti poglavlja unutar predmeta.
+3. Biljeske su podijeljenje na predmete koje unosi sam. Student dodatno moze sebi praviti poglavlja unutar predmeta.
 4. Biljeske su organizovane po studentima i pamte se u bazi podataka aplikacije.
 5. Biljeske prepravlja sam student
 
